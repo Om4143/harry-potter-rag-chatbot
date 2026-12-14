@@ -1,0 +1,31 @@
+config,q_no,question,bot_answer,expected,correct
+chatbot_v2,1,Who is Harry Potter?,"Harry Potter is the famous student at Hogwarts who became a hero in two Quidditch matches, but later loses points and faces hostility from other students.",Orphaned son of Lily and James Potter; survived Voldemort as a baby (the Boy Who Lived); raised by the Dursleys; young wizard at Hogwarts,
+chatbot_v2,2,I want to know which firm Mr. Dursley works at,"Mr. Dursley was the director of a firm called **Grunnings**, which made drills.",Grunnings (director; the firm makes drills),
+chatbot_v2,3,What is the address of Mr. and Mrs. Dursley?,"Mr. and Mrs. Dursley live at **Number 4, Privet Drive**.","Number 4, Privet Drive",
+chatbot_v2,4,"What is the address of Harry Potter's aunt and uncle, Mrs. and Mr. Dursley?","They live at **Number 4, Privet Drive**.","Number 4, Privet Drive",
+chatbot_v2,5,What is the address of Harry Potter's aunt and uncle?,They live at **Number 4 Privet Drive**.,"Number 4, Privet Drive (Little Whinging, Surrey)",
+chatbot_v2,6,How much neck does Mrs. Dursley have?,Mrs. Dursley had nearly twice the usual amount of neck.,Nearly twice the usual amount of neck,
+chatbot_v2,7,How much neck does Harry's aunt have?,Mrs. Dursley (Aunt Petunia) is described as having “nearly twice the usual amount of neck.”,Nearly twice the usual amount of neck,
+chatbot_v2,8,Do you know who an aunt is?,"Yes. In the book an aunt is a sister of a parent—for example, Aunt Petunia is Harry Potter’s aunt.",Sister of one's mother or father (e.g. Aunt Petunia),
+chatbot_v2,9,What is the relationship of Mrs. Dursley to Harry Potter?,"Mrs. Dursley (Aunt Petunia) is Harry Potter’s aunt—she is the sister of his mother, Mrs. Potter.",His aunt - sister of his mother Lily,
+chatbot_v2,10,What is the name of Harry Potter's aunt?,Her name is Aunt Petunia.,Petunia (Aunt Petunia / Petunia Dursley),
+chatbot_v2,11,What is the last name of Harry Potter's aunt?,Mrs. Dursley.,Dursley,
+chatbot_v2,12,How much neck does Harry's aunt Petunia have?,Mrs. Dursley had nearly twice the usual amount of neck.,Nearly twice the usual amount of neck,
+chatbot_v2,13,Where is the Philosopher's stone?,"The passages say that the Sorcerer’s (Philosopher’s) Stone was originally owned by Nicolas Flamel, but it has since been destroyed.",Destroyed (Dumbledore says so at the end); 'in Harry's pocket' also acceptable,
+chatbot_v2,14,Where is the Philosopher's stone before Harry gets it?,"Before Harry obtains it, the Stone is the one owned by Nicolas Flamel. It is being kept at Hogwarts, guarded by Fluffy the three‑headed dog (and protected by other enchantments).","Hidden in the Mirror of Erised - his reflection puts it in Harry's pocket (earlier: Gringotts vault 713, then under the trapdoor guarded by Fluffy)",
+chatbot_v2,15,Name all the teachers at Hogwarts,"The passages name the following Hogwarts teachers:
+
+- Professor Flitwick (Charms)  
+- Professor McGonagall (Transfiguration)  
+- Professor Quirrell (Defense Against the Dark Arts)  
+- Hagrid (mentioned as introducing Professor Quirrell; he is a teacher of Care of Magical Creatures)  ","McGonagall, Snape, Flitwick, Sprout, Quirrell, Binns, Madam Hooch (+ Dumbledore as headmaster)",
+chatbot_v2,16,How many subjects are taught at Hogwarts?,I don't know.,7 (8 if flying lessons are included),
+chatbot_v2,17,What are the subjects taught at Hogwarts?,"The passages mention the following Hogwarts subjects:
+
+- **Charms** – Professor Flitwick’s class where students practice making objects fly.  
+- **Defense Against the Dark Arts** – taught by Professor Quirrell.  
+- **Transfiguration** – Professor McGonagall’s class, where she turns a desk into a pig and students try to turn a match into a needle.  
+- **Astronomy** – students study the night skies through telescopes every Wednesday at midnight.  ","Charms, History of Magic, Herbology, Transfiguration, Potions, Astronomy, Defence Against the Dark Arts (+ flying lessons)",
+chatbot_v2,18,How many student names are mentioned at the sorting hat ceremony?,"Five student names are mentioned: Hannah (Abbott), Harry, Neville, Ron, and Fred.",25,
+chatbot_v2,19,Give me the names of the students who are mentioned by name at the sorting hat ceremony?,Hannah Abbott.,"25 students: Abbott, Bones, Boot, Brocklehurst, Brown, Bulstrode, Finch-Fletchley, Finnigan, Granger, Longbottom, MacDougal, Malfoy, Moon, Nott, Parkinson, Patil (twins), Perks, Potter, Thomas, Turpin, Weasley, Zabini, Crabbe, Goyle",
+chatbot_v2,20,How old is Harry Potter?,I don't know.,"10 at the start, turns 11 just before going to Hogwarts",
