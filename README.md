@@ -104,4 +104,7 @@ The book text is copyrighted and is **not** included in this repository. Use you
 
 ## Authors
 
-Omveer Singh & Tatiana Pashkova – WBS Coding School, Data Science Bootcamp
+- **Omveer Singh**
+- **Tatiana Pashkova** – [GitHub](https://github.com/tatiana-pashkova)
+
+WBS Coding School – Data Science Bootcamp
